@@ -1,0 +1,44 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "content": "HTML es muy facil",
+      "important": true
+    },
+    {
+      "id": "2",
+      "content": "Los browsers solo pueden ejecutarse con JS",
+      "important": true
+    },
+    {
+      "id": "3",
+      "content": "GET y POST son los metodos mas importantes del protocolo HTTP",
+      "important": true
+    },
+    {
+      "id": "4",
+      "content": "REACT funciona del lado del cliente",
+      "important": true
+    },
+    {
+      "id": "7188",
+      "content": "Esta es otra run",
+      "important": false
+    },
+    {
+      "id": "1c66",
+      "content": "Programacion OO",
+      "important": false
+    },
+    {
+      "id": "1af9",
+      "content": "LLLLLL",
+      "important": false
+    },
+    {
+      "id": "2f65",
+      "content": "EOEOEOEO",
+      "important": false
+    }
+  ]
+}

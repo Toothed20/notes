@@ -1,0 +1,62 @@
+h1 {
+    color: rgba(168, 11, 11, 0.596);
+    font-style: italic;
+    text-align: center;
+
+}
+
+button {
+    background-color: #691308;
+    color: white;
+    padding: 4px 12px;
+    border: none; 
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3 ease, transform 0.2 ease;
+    margin-left: 2rem;
+}
+
+button:hover {
+    background-color: #2b1211;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.90);
+}
+
+.boton2 {
+    background-color: #8a3636;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3 ease, transform 0.2 ease;
+}
+
+.boton2:hover {
+    background-color: #690b0b;
+    transform: scale(1.05);
+
+}
+
+.boton2:active {
+    transform: scale(0.90);
+}
+
+.note{
+    color: grey;
+    padding-top: 5px;
+    font-size: 15px;
+}
+
+.error{
+    color: red;
+    background-color: rgb(255, 255, 255);
+    font-size: 20px;
+    border-style: solid;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 10px;
+}
